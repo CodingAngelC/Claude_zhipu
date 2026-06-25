@@ -11,5 +11,5 @@
             "Bash(rm -rf *)"
         ]
     },
-    "autoCompactEnabled": 80
+    "autoCompactThreshold": 80
 }
